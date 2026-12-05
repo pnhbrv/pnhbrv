@@ -2,7 +2,7 @@
 
 <h3>Mon projet</h3>
 <a href="https://github.com/TON_PSEUDO/DEVALGO">
-  <img src="./devalgo-bubble.svg" width="420" alt="Repository DEVALGO" />
+  <img src="./devalgo-bubble.svg" width="360" alt="Repository DEVALGO" />
 </a>
 
 <h3>Me contacter</h3> <p> <a href="https://discord.com/users/658575226912899072"> <img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /> </a> <a href="mailto:yaelpinheiroberville@gmail.com"> <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p> </div>
