@@ -3,7 +3,7 @@
 <a href="https://github.com/pnhbrv/SAE_DEVALGO"><img src="./devalgo-bubble.svg?v=3" width="300" alt="Repository DEVALGO" /></a>
 <a href="https://github.com/DarochaAlban/SAEprojetFI_groupeD"><img src="./saefi-bubble.svg" width="300" alt="Repository SAE FI" /></a>
 <a href="https://github.com/pnhbrv/Multiverse"><img src="./multiverse-bubble.svg" width="300" alt="Repository Multiverse" /></a>
-<h3>Me contacter</h3> <p> <a href="https://discord.com/users/658575226912899072"> <img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /> </a> <a href="mailto:yaelpinheiroberville@gmail.com"> <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /> </a> </p> </div>
+<h3>Me contacter</h3> <p> <a href="https://discord.com/users/658575226912899072"><img src="https://img.shields.io/badge/Discord-000000?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a> <a href="mailto:yaelpinheiroberville@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> </p> </div>
 
 
 
